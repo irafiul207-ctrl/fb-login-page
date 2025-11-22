@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f2f4f7;
+
+
+}
+
+.name {
+    margin: 35px auto 5px;
+    text-align: center;
+    color: rgb(8, 102, 255);
+    font-size: xxx-large;
+
+
+}
+
+
+.p {
+    text-align: center;
+    margin-top: 0%;
+}
+
+body {
+    background: #f0f2f5;
+}
+
+.main-box {
+    height: 420px;
+    width: 350px;
+    background: white;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0, 1);
+    margin-top: 15px;
+
+
+}
+
+form {
+    background-color: white;
+    font-size: 14px;
+}
+
+.email {
+    width: 300px;
+    height: 42px;
+    background-color: white;
+    border: 1px solid rgb(239, 239, 243);
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+
+
+.password {
+    width: 300px;
+    height: 42px;
+    background-color: white;
+    border: 1px solid lch(87.83% 8.37 290.88);
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 5px;
+
+}
+
+.login {
+    width: 300px;
+    height: 38px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: #1b6ef3;
+    color: none;
+    cursor: pointer;
+
+
+
+}
+
+.fr {
+    text-decoration: none;
+    background: none;
+}
+
+.cna {
+    height: 50px;
+    width: 250px;
+    background-color: rgb(133, 207, 22);
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+
+
+}
+
+.fr:hover {
+    text-decoration: underline;
+}
+
+.l {
+    color: #ffffff;
+    background-color: transparent;
+}
+
+.login:hover {
+    background-color: #3f83f1;
+}
+
+.cna2 {
+    color: #ffffff;
+    background: transparent;
+}
+
+.cna:hover {
+    background-color: rgb(128, 226, 31);
+}
